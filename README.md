@@ -80,3 +80,25 @@ uv run jupyter lab
 ```
 
 Open `final_project.ipynb` and run all cells. The first run downloads the source if it is absent and verifies its SHA-256 hash. The source file is deliberately excluded from Git because of its size. `mainline` holds the latest shared work; `Abhi` is currently synchronized with it.
+
+
+## Milestone 3 — EDA, baseline, and modeling plan
+
+At equal audience sizes, does estimated advertising uplift generate more incremental conversions than ranking users by how likely they are to convert without ads? The working comparison uses randomized ad eligibility. Actual exposure is recorded after assignment.
+
+Open the [Milestone 3 notebook](milestone_3/team_4_milestone_3_notebook.ipynb). From the repository root, run:
+
+```bash
+cd milestone_3
+uv sync --locked
+uv run jupyter lab team_4_milestone_3_notebook.ipynb
+```
+
+The notebook downloads and verifies corrected Criteo v2.1 if the file is missing. It reuses the seeded 5 million-user sample, with 3 million training users, 1 million validation users, and 1 million reserved for final policy comparison. The EDA shows rare conversions and features with different scales, so the logistic baseline uses training-only standardization and rare-event metrics.
+
+| Validation controls | Average precision ↑ | Log loss ↓ |
+| --- | ---: | ---: |
+| Constant training control rate | 0.001918 | 0.013916 |
+| Control-only logistic regression | 0.177491 | 0.008770 |
+
+The top-scored 10% contained 254 of 288 observed validation-control conversions. This measures baseline propensity. Next, we plan to fit a random forest T-learner and an honest causal forest and compare both with logistic propensity and random targeting on held-out randomized data at equal audience sizes.
