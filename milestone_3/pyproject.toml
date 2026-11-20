@@ -1,0 +1,12 @@
+[project]
+name = "cs209a-final-project"
+version = "2026.0"
+description = "Milestone 3: Criteo uplift EDA and baseline modeling"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "jupyterlab>=4,<5",
+    "matplotlib>=3.10,<4",
+    "numpy>=2.3,<3",
+    "pandas>=3,<4",
+    "scikit-learn>=1.9,<2",
+]
