@@ -10,6 +10,16 @@ Abhi Gunasekar · Lily Nguyen · Matthew Surprenant · Parth Harish
 
 An ad can precede a conversion without causing it. We use randomized treatment and control data to distinguish customers likely to convert anyway from customers whose conversion may be caused by advertising. The immediate Milestone 2 goal is to establish a trustworthy, usable table and a question the data can answer. Modeling and full exploratory analysis belong to Milestone 3.
 
+## Milestone 4 — Final modeling and code submission
+
+The final notebook compares random targeting, logistic propensity, a random forest T-learner, and an honest causal forest at equal audience sizes. It estimates incremental conversions from randomized ad eligibility.
+
+- [Executed notebook](milestone_4/cs1090a_ms4_main_group04.ipynb)
+- [Setup and dataset instructions](milestone_4/README.md)
+- [Canvas code ZIP](milestone_4/cs1090a_ms4_code_group04.zip)
+
+Extract the ZIP and run `python3.13 run_notebook.py` on macOS or Linux, or `py -3.13 run_notebook.py` on Windows. The launcher creates a project environment and opens the notebook in JupyterLab.
+
 ## Start here
 
 | File | Purpose | Status |

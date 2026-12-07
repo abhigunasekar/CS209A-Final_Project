@@ -16,3 +16,6 @@ venv/
 *.tar.*
 data/
 outputs/
+
+# Versioned Canvas submission package
+!/milestone_4/cs1090a_ms4_code_group04.zip

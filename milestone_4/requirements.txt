@@ -1,0 +1,10 @@
+# Versions used to verify the complete Milestone 4 notebook with Python 3.13.
+ipykernel==7.4.0
+ipython==9.18.1
+jupyterlab==4.6.6
+matplotlib==3.11.2
+numpy==2.5.5
+pandas==3.1.1
+scikit-learn==1.9.1
+econml==0.17.1
+scipy==1.18.1
